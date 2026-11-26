@@ -1,0 +1,98 @@
+::: {align="center"}
+# Hey, I'm Amjad 👋
+
+### Java Backend Developer \| Building practical things with code
+
+I enjoy turning ideas into reliable backend applications --- from
+designing REST APIs and securing endpoints to working with databases and
+integrating AI-powered features.
+
+[![GitHub](https://img.shields.io/badge/GitHub-ShadowNode12-181717?style=for-the-badge&logo=github)](https://github.com/ShadowNode12)
+:::
+
+------------------------------------------------------------------------
+
+## 👨‍💻 About Me
+
+-   🎓 Computer Science Engineering student, graduating in **2027**
+-   ☕ Focused on **Java 21 and Spring Boot**
+-   🔧 Interested in backend development, API design, authentication,
+    and database-driven applications
+-   🤖 Exploring practical AI integration through the **Gemini API**
+-   📚 Practising Data Structures and Algorithms
+-   🌱 Currently learning **frontend development**, starting with
+    JavaScript and React
+
+## 🛠️ Technologies
+
+**Backend**
+
+![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring
+Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring
+Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![REST
+API](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
+
+**Database & Tools**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+
+**Currently Learning**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-Learning-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-Learning-61DAFB?style=flat-square&logo=react&logoColor=black)
+
+## 🚀 Projects
+
+### [Daily Activity Tracker](https://github.com/ShadowNode12/activity-tracker)
+
+A productivity application focused on daily task tracking, consistency,
+and progress insights.
+
+-   Built a layered backend using **Java, Spring Boot, and MySQL**
+-   Implemented JWT-based authentication and user-specific task
+    operations
+-   Integrated an AI Coach using the Gemini API
+-   Worked on usage quotas, database migrations, and automated testing
+
+### [CollabCode](https://github.com/ShadowNode12/CollabCode)
+
+A collaborative coding project currently under development.
+
+### [NeetCode Submissions](https://github.com/ShadowNode12/neetcode-submissions)
+
+A collection of my Data Structures and Algorithms practice and
+problem-solving progress.
+
+------------------------------------------------------------------------
+
+## 📈 What I'm Working Towards
+
+I'm strengthening my backend engineering fundamentals while gradually
+building frontend skills. My goal is to become a well-rounded developer
+who can understand, build, and deliver complete applications.
+
+## 💻 Coding & Problem Solving
+
+I practise Data Structures and Algorithms to strengthen my problem-solving skills.
+
+- **LeetCode:** [@ShadowNode](https://leetcode.com/u/ShadowNode/)
+
+## 🤝 Let's Connect
+
+-   **GitHub:** [@ShadowNode12](https://github.com/ShadowNode12)
+-   **LinkedIn:** [Connect with
+    me](https://www.linkedin.com/in/amjad-khan-67545b3a8/)
+
+------------------------------------------------------------------------
+
+::: {align="center"}
+*Building, learning, and improving --- one commit at a time.* 🚀
+:::
