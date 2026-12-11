@@ -11,7 +11,7 @@ I enjoy turning ideas into reliable backend applications — from designing REST
 ## 👨‍💻 About Me
 
 - 🎓 Computer Science Engineering student, graduating in **2027**
-- ☕ Focused on **Java 21 and Spring Boot**
+- ☕ Focused on **Java and Spring Boot**
 - 🔧 Interested in backend development, API design, authentication, and database-driven applications
 - 🤖 Exploring practical AI integration through the **Gemini API**
 - 📚 Practising Data Structures and Algorithms
