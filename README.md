@@ -46,9 +46,9 @@ I enjoy turning ideas into reliable backend applications — from designing REST
 
 A productivity application focused on daily task tracking, consistency, and progress insights.
 
-- Built a layered backend using **Java, Spring Boot, and MySQL**
-- Implemented JWT-based authentication and user-specific task operations
-- Integrated an AI Coach using the Gemini API
+- Built a **layered backend** using **Java, Spring Boot, and MySQL**
+- Implemented **JWT-based authentication** and user-specific task operations
+- Integrated an **AI Coach** using the **Gemini API**
 - Worked on usage quotas, database migrations, and automated testing
 
 ### [CollabCode](https://github.com/ShadowNode12/CollabCode)
