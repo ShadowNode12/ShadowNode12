@@ -2,7 +2,7 @@
 
 ### Java Backend Developer | Building practical things with code
 
-I enjoy turning ideas into reliable backend applications — from designing REST APIs and securing endpoints to working with databases and integrating AI-powered features.
+I enjoy turning ideas into reliable applications — from designing REST APIs and securing endpoints to building interfaces, working with databases, and integrating AI-powered features.
 
 [![GitHub](https://img.shields.io/badge/GitHub-ShadowNode12-181717?style=for-the-badge&logo=github)](https://github.com/ShadowNode12)
 
@@ -15,7 +15,7 @@ I enjoy turning ideas into reliable backend applications — from designing REST
 - 🔧 Interested in backend development, API design, authentication, and database-driven applications
 - 🤖 Exploring practical AI integration through the **Gemini API**
 - 📚 Practising Data Structures and Algorithms
-- 🌱 Currently learning **frontend development**, starting with JavaScript and React
+- 🌱 Building frontend skills with **JavaScript, React, and Vite**
 
 ## 🛠️ Technologies
 
@@ -44,11 +44,11 @@ I enjoy turning ideas into reliable backend applications — from designing REST
 
 ### [Daily Activity Tracker](https://github.com/ShadowNode12/activity-tracker)
 
-A productivity application focused on daily task tracking, consistency, and progress insights.
+A full-stack productivity application for daily task tracking, consistency, and progress insights.
 
-- Built a **layered backend** using **Java, Spring Boot, and MySQL**
-- Implemented **JWT-based authentication** and user-specific task operations
-- Integrated an **AI Coach** using the **Gemini API**
+- Built a layered **Java, Spring Boot, and MySQL** backend with JWT authentication and user-specific task access
+- Integrated a responsive **React and Vite** frontend with protected task, progress, daily quote, and AI Coach APIs
+- Added analytics, a focus timer, and a Gemini-powered AI Coach
 - Worked on usage quotas, database migrations, and automated testing
 
 ### [CollabCode](https://github.com/ShadowNode12/CollabCode)
@@ -76,7 +76,7 @@ A collection of my Data Structures and Algorithms practice and problem-solving p
 
 ## 📈 What I'm Working Towards
 
-I'm strengthening my backend engineering fundamentals while gradually building frontend skills. My goal is to become a well-rounded developer who can understand, build, and deliver complete applications.
+I'm strengthening my backend engineering fundamentals while continuing to grow my frontend skills. My goal is to become a well-rounded developer who can understand, build, and deliver complete applications.
 
 ## 💻 Coding & Problem Solving
 
